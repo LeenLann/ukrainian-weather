@@ -1,0 +1,44 @@
+{
+    "coord": {
+        "lon": 25.3424,
+        "lat": 50.7593
+    },
+    "weather": [
+        {
+            "id": 804,
+            "main": "Clouds",
+            "description": "overcast clouds",
+            "icon": "04d"
+        }
+    ],
+    "base": "stations",
+    "main": {
+        "temp": 280.45,
+        "feels_like": 277.02,
+        "temp_min": 280.45,
+        "temp_max": 280.45,
+        "pressure": 1019,
+        "humidity": 67,
+        "sea_level": 1019,
+        "grnd_level": 994
+    },
+    "visibility": 10000,
+    "wind": {
+        "speed": 5.85,
+        "deg": 284,
+        "gust": 10.97
+    },
+    "clouds": {
+        "all": 100
+    },
+    "dt": 1765527216,
+    "sys": {
+        "country": "UA",
+        "sunrise": 1765519898,
+        "sunset": 1765548796
+    },
+    "timezone": 7200,
+    "id": 702569,
+    "name": "Lutsk",
+    "cod": 200
+}
